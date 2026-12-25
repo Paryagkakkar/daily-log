@@ -20,11 +20,11 @@ A beginner-friendly DSA curriculum, published **two lessons a day** — 10:00 an
 ## Stats
 
 <!-- STATS:START -->
-- **Day:** —
-- **Published:** 0
-- **Upcoming:** 45
-- **Started:** —
-- **Last publish:** —
+- **Day:** 1
+- **Published:** 1
+- **Upcoming:** 44
+- **Started:** 2026-12-25
+- **Last publish:** 2026-12-25 13:47 IST
 <!-- STATS:END -->
 
 ## Lessons
@@ -32,6 +32,7 @@ A beginner-friendly DSA curriculum, published **two lessons a day** — 10:00 an
 <!-- INDEX:START -->
 | # | Lesson | Published |
 |---|--------|-----------|
+| 01 | [What is an Array?](dsa/01-what-is-an-array.md) | 2026-12-25 13:47 IST |
 <!-- INDEX:END -->
 
 ## Adding more
