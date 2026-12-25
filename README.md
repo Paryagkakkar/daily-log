@@ -5,11 +5,11 @@ A daily DSA log. Twice a day — **10:00 and 18:00 IST** — a GitHub Actions wo
 ## Stats
 
 <!-- STATS:START -->
-- **Day:** —
-- **Published:** 0
-- **Upcoming:** 24
-- **Started:** —
-- **Last publish:** —
+- **Day:** 1
+- **Published:** 1
+- **Upcoming:** 23
+- **Started:** 2026-12-25
+- **Last publish:** 2026-12-25 13:42 IST
 <!-- STATS:END -->
 
 ## Concepts
@@ -17,6 +17,7 @@ A daily DSA log. Twice a day — **10:00 and 18:00 IST** — a GitHub Actions wo
 <!-- INDEX:START -->
 | # | Concept | Published |
 |---|---------|-----------|
+| 01 | [Time & Space Complexity (Big-O)](dsa/01-big-o-complexity.md) | 2026-12-25 13:42 IST |
 <!-- INDEX:END -->
 
 ## Adding more
