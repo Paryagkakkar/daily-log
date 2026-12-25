@@ -1,25 +1,39 @@
 # daily-log
 
-A daily DSA log. Twice a day — **10:00 and 18:00 IST** — a GitHub Actions workflow publishes the next concept from [`_queue/`](_queue) into [`dsa/`](dsa), updates this index, and pushes.
+A beginner-friendly DSA curriculum, published **two lessons a day** — 10:00 and 18:00 IST — by a GitHub Actions workflow. Each lesson is small enough to finish in one sitting: idea → example → code → things to try.
+
+## Roadmap
+
+| Section | Lessons |
+|---|---|
+| Arrays (+ Big-O) | 01–10 |
+| Strings | 11–12 |
+| Linked Lists | 13–20 |
+| Stacks & Queues | 21–26 |
+| Hashing | 27–29 |
+| Recursion | 30–31 |
+| Trees | 32–34 |
+| Graphs | 35–39 |
+| Sorting & Binary Search | 40–42 |
+| Dynamic Programming | 43–45 |
 
 ## Stats
 
 <!-- STATS:START -->
-- **Day:** 1
-- **Published:** 1
-- **Upcoming:** 23
-- **Started:** 2026-12-25
-- **Last publish:** 2026-12-25 13:42 IST
+- **Day:** —
+- **Published:** 0
+- **Upcoming:** 45
+- **Started:** —
+- **Last publish:** —
 <!-- STATS:END -->
 
-## Concepts
+## Lessons
 
 <!-- INDEX:START -->
-| # | Concept | Published |
-|---|---------|-----------|
-| 01 | [Time & Space Complexity (Big-O)](dsa/01-big-o-complexity.md) | 2026-12-25 13:42 IST |
+| # | Lesson | Published |
+|---|--------|-----------|
 <!-- INDEX:END -->
 
 ## Adding more
 
-Drop a markdown file into `_queue/` named like `25-your-topic.md`. The numeric prefix controls order; the `# Title` on the first line becomes the index entry. When the queue is empty the workflow opens an issue to remind you.
+Drop a markdown file into `_queue/` named like `46-your-topic.md` — the numeric prefix controls order and the `# Title` line becomes the index entry. When the queue is empty, the workflow opens an issue to remind you.
