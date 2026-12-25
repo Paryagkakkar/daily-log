@@ -23,10 +23,10 @@ Lessons land inside [`dsa/`](dsa/README.md), one folder per topic. Keep your own
 
 <!-- STATS:START -->
 - **Day:** 1
-- **Published:** 0
-- **Upcoming:** 45
+- **Published:** 1
+- **Upcoming:** 44
 - **Started:** 2026-12-25
-- **Last publish:** —
+- **Last publish:** 2026-12-25 14:01 IST
 <!-- STATS:END -->
 
 ## Lessons
@@ -34,6 +34,7 @@ Lessons land inside [`dsa/`](dsa/README.md), one folder per topic. Keep your own
 <!-- INDEX:START -->
 | # | Lesson | Topic | Published |
 |---|--------|-------|-----------|
+| 01 | [What is an Array?](dsa/arrays/01-what-is-an-array.md) | arrays | 2026-12-25 14:01 IST |
 <!-- INDEX:END -->
 
 ## Adding more lessons
