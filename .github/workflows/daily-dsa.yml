@@ -1,4 +1,4 @@
-name: Daily log
+name: Daily DSA
 
 on:
   schedule:
@@ -8,24 +8,27 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
-  group: daily-log
+  group: daily-dsa
   cancel-in-progress: false
 
 jobs:
-  append:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Append entry and update README
-        run: python3 .github/scripts/append_log.py
+      - name: Publish next concept
+        id: publish
+        run: python3 .github/scripts/publish_dsa.py
 
       - name: Commit and push
+        if: steps.publish.outputs.published == 'true'
         run: |
           git config user.name "Paryag Kakkar"
           git config user.email "175297826+Paryagkakkar@users.noreply.github.com"
-          git add log.md README.md
-          git commit -m "log: $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M IST')"
+          git add -A
+          git commit -F /tmp/commit_msg.txt
           git push
