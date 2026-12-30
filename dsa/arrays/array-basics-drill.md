@@ -37,3 +37,17 @@ Explain why reading a known index is O(1), finding an arbitrary value in an unso
 ## Self-review
 
 Implement the exercises in C++ or Python. Test negative values, duplicate values, an empty input, and a single-element input. Record your own solutions in `practice.md` when finished.
+
+## 2026-12-30 — Evening: First adjacent drop
+
+AI-assisted practice exercise: Given an integer array `a`, return the smallest index `i >= 1` such that `a[i] < a[i - 1]`, or `-1` if no such index exists. Use zero-based indexing; equal adjacent values are not a drop.
+
+| Input | Expected output |
+| --- | --- |
+| `[2, 2, 5, 3]` | `3` |
+| `[-3, -3, 0]` | `-1` |
+| `[7, 6]` | `1` |
+| `[]` | `-1` |
+| `[4]` | `-1` |
+
+Hint: Start at index 1 and compare each element with its predecessor. Return immediately on the first drop. Aim for O(n) time and O(1) auxiliary space.
