@@ -71,3 +71,19 @@ return (sum, count)
 For `[4, -3, 0, 7, 2]`, the sum is `10` and the even count is `3`. For `[]`, return `(0, 0)`. Zero and negative even numbers count as even.
 
 The loop visits exactly n elements; time is O(n), and auxiliary space is O(1). Interview check: if you add a second independent loop over all n elements, does the complexity become O(2n) or O(n²)? Explain why constants are dropped in Big-O notation.
+
+## 2026-12-31 — Evening: Second-largest distinct value
+
+AI-assisted practice exercise: Given an integer array, find its second-largest **distinct** value using just one traversal. Return `None` (or an empty optional in C++) when fewer than two distinct values exist. Do not sort or allocate a second array.
+
+| Input | Expected output |
+| --- | --- |
+| `[4, 4, 1, 3]` | `3` |
+| `[-9, -2, -5]` | `-5` |
+| `[6, 6]` | `None` |
+| `[7]` | `None` |
+| `[]` | `None` |
+
+Hint: Maintain the largest and second-largest distinct values seen so far. When a new maximum appears, move the previous maximum into second place. Ignore duplicates of the current maximum. Use an explicit missing-value state instead of initializing both candidates to zero.
+
+Target: O(n) time and O(1) auxiliary space. Explain why scanning once is sufficient.
