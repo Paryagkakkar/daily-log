@@ -51,3 +51,23 @@ AI-assisted practice exercise: Given an integer array `a`, return the smallest i
 | `[4]` | `-1` |
 
 Hint: Start at index 1 and compare each element with its predecessor. Return immediately on the first drop. Aim for O(n) time and O(1) auxiliary space.
+
+## 2026-12-31 — Morning: Traversal and operation counting
+
+AI-assisted concept note: A traversal examines array elements one at a time. Several constant-time operations inside one loop still take O(n) time in total; two consecutive full traversals also take O(n), while two nested full traversals take O(n²).
+
+**Worked example:** Find the sum and the number of even elements in one pass.
+
+```text
+sum = 0
+count = 0
+for x in a:
+    sum = sum + x
+    if x % 2 == 0:
+        count = count + 1
+return (sum, count)
+```
+
+For `[4, -3, 0, 7, 2]`, the sum is `10` and the even count is `3`. For `[]`, return `(0, 0)`. Zero and negative even numbers count as even.
+
+The loop visits exactly n elements; time is O(n), and auxiliary space is O(1). Interview check: if you add a second independent loop over all n elements, does the complexity become O(2n) or O(n²)? Explain why constants are dropped in Big-O notation.
