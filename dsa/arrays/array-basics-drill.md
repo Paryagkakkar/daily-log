@@ -87,3 +87,18 @@ AI-assisted practice exercise: Given an integer array, find its second-largest *
 Hint: Maintain the largest and second-largest distinct values seen so far. When a new maximum appears, move the previous maximum into second place. Ignore duplicates of the current maximum. Use an explicit missing-value state instead of initializing both candidates to zero.
 
 Target: O(n) time and O(1) auxiliary space. Explain why scanning once is sufficient.
+
+## 2027-01-01 — Morning: Prefix sums for range queries
+
+AI-assisted concept note: If an array does not change and many range-sum queries are needed, precompute a prefix array `p` of length `n + 1`. Let `p[0] = 0` and `p[i + 1] = p[i] + a[i]`. Then the sum from index `l` through index `r` (both inclusive) is `p[r + 1] - p[l]`.
+
+```text
+p = [0] * (n + 1)
+for i in 0 .. n-1:
+    p[i+1] = p[i] + a[i]
+range_sum(l, r) = p[r+1] - p[l]
+```
+
+**Worked example:** For `a = [3, -2, 5, 1]`, `p = [0, 3, 1, 6, 7]`. Query `(1, 3)` returns `7 - 3 = 4`; query `(0, 0)` returns `3 - 0 = 3`. The empty array has `p = [0]` and no valid nonempty range queries.
+
+Preprocessing takes O(n) time and O(n) extra space; each valid query takes O(1) time. Use a sufficiently wide integer type for large cumulative sums. Interview check: why is `p[r] - p[l]` incorrect for an inclusive range?
