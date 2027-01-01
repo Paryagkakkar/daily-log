@@ -102,3 +102,20 @@ range_sum(l, r) = p[r+1] - p[l]
 **Worked example:** For `a = [3, -2, 5, 1]`, `p = [0, 3, 1, 6, 7]`. Query `(1, 3)` returns `7 - 3 = 4`; query `(0, 0)` returns `3 - 0 = 3`. The empty array has `p = [0]` and no valid nonempty range queries.
 
 Preprocessing takes O(n) time and O(n) extra space; each valid query takes O(1) time. Use a sufficiently wide integer type for large cumulative sums. Interview check: why is `p[r] - p[l]` incorrect for an inclusive range?
+
+## 2027-01-01 — Evening: Find a balance index
+
+AI-assisted practice exercise: Return the smallest index `i` where the sum of all elements strictly to its left equals the sum of all elements strictly to its right. Do not include `a[i]` in either sum. Return `-1` if no such index exists; an empty side has sum zero.
+
+| Input | Expected output |
+| --- | --- |
+| `[1, 7, 3, 6, 5, 6]` | `3` |
+| `[2, 1, -1]` | `0` |
+| `[0, 0, 0]` | `0` |
+| `[8]` | `0` |
+| `[1, 2, 3]` | `-1` |
+| `[]` | `-1` |
+
+Hint: Calculate the total sum once. During a second traversal, maintain a running prefix sum `left`. Before adding the current element, the right-side sum is `total - left - a[i]`. Compare the two sums, then update `left` if they differ.
+
+Target: O(n) time and O(1) auxiliary space. Explain why storing the full prefix array is unnecessary for this particular query pattern.
