@@ -119,3 +119,18 @@ AI-assisted practice exercise: Return the smallest index `i` where the sum of al
 Hint: Calculate the total sum once. During a second traversal, maintain a running prefix sum `left`. Before adding the current element, the right-side sum is `total - left - a[i]`. Compare the two sums, then update `left` if they differ.
 
 Target: O(n) time and O(1) auxiliary space. Explain why storing the full prefix array is unnecessary for this particular query pattern.
+
+## 2027-01-02 — Morning: Build a frequency map
+
+AI-assisted concept note: A hash map stores key-value pairs. To count occurrences in an array, use each distinct integer as the key and its occurrence count as the value. This avoids repeatedly scanning the array for every distinct integer.
+
+```text
+freq = empty map
+for x in a:
+    freq[x] = freq.get(x, 0) + 1
+return freq
+```
+
+**Worked example:** For `[4, -1, 4, 0, -1, 4]`, the resulting map is `{4: 3, -1: 2, 0: 1}`. An empty array produces `{}`. Map iteration order is not part of the result. In C++, `unordered_map<int, int>` supports this pattern with `++freq[x]`; in Python, use a dictionary with `get`.
+
+With average O(1) hash-map lookup and update, building the map takes expected O(n) time and O(k) extra space for k distinct values. Hash collisions can worsen the running time. Interview check: why does a nested counting loop potentially take O(n²) instead?
