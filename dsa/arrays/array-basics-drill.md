@@ -134,3 +134,19 @@ return freq
 **Worked example:** For `[4, -1, 4, 0, -1, 4]`, the resulting map is `{4: 3, -1: 2, 0: 1}`. An empty array produces `{}`. Map iteration order is not part of the result. In C++, `unordered_map<int, int>` supports this pattern with `++freq[x]`; in Python, use a dictionary with `get`.
 
 With average O(1) hash-map lookup and update, building the map takes expected O(n) time and O(k) extra space for k distinct values. Hash collisions can worsen the running time. Interview check: why does a nested counting loop potentially take O(n²) instead?
+
+## 2027-01-02 — Evening: First non-repeating element
+
+AI-assisted practice exercise: Given an integer array, return the index of its first element that occurs exactly once in the entire array, or `-1` if every element repeats. Use zero-based indexing and preserve the original order.
+
+| Input | Expected output |
+| --- | --- |
+| `[4, -1, 4, 0, -1, 4]` | `3` |
+| `[5, 1, 5, 3]` | `1` |
+| `[2, 2, -3, -3]` | `-1` |
+| `[-7]` | `0` |
+| `[]` | `-1` |
+
+Hint: Build a frequency map in the first traversal. Scan the original array in the second traversal and return the first index whose frequency is one. Do not rely on the iteration order of a hash map.
+
+Target: expected O(n) time and O(k) auxiliary space for k distinct elements. Explain why inspecting only the map keys may not preserve the required original order.
